@@ -1,0 +1,103 @@
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+:root {
+  /* ------------------ Base Colors ------------------ */
+  --bg-color: #FFFFFF;           /* White background */
+  --heading-color: #111111;      /* Big headings */
+  --text-color: #333333;         /* Normal text */
+  --muted-text-color: #777777;   /* Small / subtle text */
+
+  /* ------------------ Accent / Buttons ------------------ */
+  --primary-color: #E6A6B0;       /* Main button / accent */
+  --primary-hover-color: #D98C99; /* Button hover effect */
+  --secondary-accent: #F5DCE1;    /* Optional highlight / card bg */
+  --border-color: #EAD6DA;        /* Subtle border / divider */
+
+  /* ------------------ Typography Sizes (rem) ------------------ */
+  --font-size-h1: 2.5rem;   /* Hero / biggest headings */
+  --font-size-h2: 2rem;     /* Section titles */
+  --font-size-h3: 1.75rem;  /* Subsection headings */
+  --font-size-h4: 1.5rem;   /* Smaller headings */
+  --font-size-h5: 1.25rem;  /* Subtle headings */
+  --font-size-h6: 1.125rem; /* Tiny headings / card titles */
+
+  --font-size-body: 1rem;       /* Normal paragraph text */
+  --font-size-small: 0.875rem;  /* Muted / small text */
+  --font-size-xs: 0.75rem;      /* Extra small / captions / footnotes */
+
+  /* ------------------ Typography Weights ------------------ */
+  --font-weight-light: 300;
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+}
+
+body {
+    background: var(--bg-color);
+    font-family: 'Poppins', sans-serif;
+}
+
+header .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    
+    background-color: var(--primary-color);
+}
+
+header .navbar .nav-logo .logo-text {
+    color: var(--bg-color);
+}
+
+.navbar .nav-menu {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+    color: var(--bg-color);
+}
+
+.navbar .nav-menu .nav-link {
+    display: block;
+    padding: 10px 18px;
+    border-radius: 25px;
+    transition: 0.3s ease;
+    cursor: pointer;
+}
+
+.navbar .nav-menu .nav-link:hover {
+    background-color: var(--bg-color);
+    color: var(--heading-color);
+    transform: scale(1.05);
+}
+
+.navbar .nav-menu .nav-link:active {
+    background-color: var(--heading-color);
+    color: var(--heading-color);
+    transform: scale(1.08);
+}
+
+/* Hero Section */
+
+.hero-section .button a { 
+    color: var(--heading-color);
+}
+
+.hero-section img {
+    width: 500px;
+    height: 500px;
+}
