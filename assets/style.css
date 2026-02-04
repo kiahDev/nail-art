@@ -187,7 +187,7 @@ main {
     }
 
     .hero-img-wrapper {
-        justify-content: start;
+        justify-content: center;
         margin-bottom: 2rem;
     }
 
